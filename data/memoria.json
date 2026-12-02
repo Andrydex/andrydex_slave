@@ -1,18 +1,4 @@
 {
-    "uni_a3f94d8696": {
-        "stato": "ignorato",
-        "titolo": "Dipartimento di Economia Marco Biagi - bando prot. n. 291515 del 02/10/2026 Rep. 2252/2026",
-        "url": "https://www.unimore.it/it/ateneo/bandi/dipartimento-di-economia-marco-biagi-bando-prot-n-291515-del-02102026-rep-22522026",
-        "tipo": "universita",
-        "scadenza": "07/10/2026",
-        "luogo": "Modena, Università degli Studi di Modena e Reggio Emilia",
-        "durata": "12 mesi (max 30 giorni lavorativi)",
-        "ente": "Dipartimento di Economia Marco Biagi, Università degli Studi di Modena e Reggio Emilia",
-        "argomenti": "Incarico di collaborazione per il progetto “Digitalizzazione delle procedure amministrative”, creazione di flussi automatizzati per elaborazione dati e documenti, ottimizzazione processi amministrativi.",
-        "requisiti": "Diploma di laurea v.o. in Economia e commercio, Economia aziendale o Economia politica, oppure laurea specialistica o magistrale appartenente alla classe 64/S, 84/S, LM-56 o LM-77. Conoscenza della piattaforma di automazione dei flussi di lavoro n8n, esperienza di elaborazione/analisi dati, formazione accademica nell’ambito della analisi e gestione dei dati.",
-        "voto": 7,
-        "data_rilevazione": "03/10/2026"
-    },
     "3819": {
         "stato": "ignorato",
         "data_rilevazione": "27/11/2026"
@@ -38,37 +24,6 @@
     "3828": {
         "stato": "ignorato",
         "data_rilevazione": "04/11/2026"
-    },
-    "3842": {
-        "stato": "inviato",
-        "titolo": "Highway Driving (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/highway-driving-epic-games-giveaway",
-        "scadenza": "2026-11-08 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "02/11/2026"
-    },
-    "3841": {
-        "stato": "inviato",
-        "titolo": "Dark Mystery (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/dark-mystery-epic-games-giveaway",
-        "scadenza": "2026-11-08 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "02/11/2026"
-    },
-    "3840": {
-        "stato": "inviato",
-        "titolo": "Horse Racing (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/horse-racing-epic-games-giveaway",
-        "scadenza": "2026-11-08 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "02/11/2026"
-    },
-    "uni_7c33eee6fe": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/11/2026"
     },
     "uni_1344b16eba": {
         "stato": "ignorato",
@@ -3701,5 +3656,373 @@
     "start_f301bfe5b2": {
         "stato": "ignorato",
         "data_rilevazione": "01/12/2026"
+    },
+    "uni_567164fe04": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "uni_3d623bc343": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "uni_8f36c8699c": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_03e2977b80": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_37f3a776aa": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_fbe42eefb6": {
+        "stato": "nuovo",
+        "titolo": "LEGGI TUTTOsu Economia circolare",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/economia-circolare",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Il bando si rivolge a imprese di qualsiasi dimensione (incluse le startup) che svolgono attività industriali, agroindustriali, artigiane, di servizi all'industria e centri di ricerca, che presentano progetti di riconversione produttiva verso modelli di economia circolare e un uso più efficiente e sostenibile delle risorse. Sono ammessi progetti in forma singola o congiunta.",
+        "fondo": "Finanziamento agevolato + Contributo diretto alla spesa",
+        "voto": 7,
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2da061e1fc": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a5b09000c4": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_9038c21499": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_f60c62c8f1": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_834667e071": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_3f363f09cd": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_1bbc64f416": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_0794b231ba": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_3280165253": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_0a94e541fd": {
+        "stato": "nuovo",
+        "titolo": "LEGGI TUTTO\n                        “ON - Oltre Nuove imprese a tasso zero”, dal 1° luglio 2026 disponibile solo il finanziamento agevolato",
+        "url": "https://www.invitalia.it/news-media/news/oltre-nuove-imprese-tasso-zero-dal-1deg-luglio-2026-disponibile-solo-il-finanziamento-agevolato",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese a prevalente o totale partecipazione giovanile o femminile, costituite da non più di 60 mesi (5 anni) o da costituire.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_21b7b0cefe": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_adf34c9d70": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_9990a9d35e": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a96634c94c": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2c3befac88": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a8c1009722": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_79905ee91e": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_1dc5f4f22c": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_89117ddef2": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_cc9e2be904": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_c1fba8c64e": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a63fa6639e": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_592f36c120": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_04e5ce6d7d": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_fffd3c285e": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a81697139c": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_18ea86b19c": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_330450c40b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_bb022a4466": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_21ebbf48a1": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_ae6e0803a8": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_da278248df": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2de90b29a6": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_a2c4ddde29": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_1c96bb0340": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_8efe052a15": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_f4afbe3e20": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_00016ffb60": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2cd97f0a6d": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_558e964dad": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_6601a2ec8f": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_ee8603210b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_abc46ff43d": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_d78484d412": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_f12b19126f": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_3d595b6f5a": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_e38905578d": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_5a29c29d0f": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_19c10454f1": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_613bb2b645": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2540ed3ec5": {
+        "stato": "nuovo",
+        "titolo": "Cos'è",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/contratto-di-sviluppo/sportello-pn-ric-21-27-e-tecnologie-step/cose",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia / Ministero delle Imprese e del Made in Italy",
+        "requisiti": "Il proponente è una PMI (S.r.l. con sede operativa in Molise, regione meno sviluppata) che presenta un programma di sviluppo industriale e produttivo coerente con gli ambiti del Regolamento STEP (tecnologie digitali e innovazione delle tecnologie deeptech / tecnologie pulite ed efficienti), garantendo il rispetto del principio DNSH e localizzando l'unità produttiva nelle regioni meno sviluppate (Molise).",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_46b276294b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_db78583309": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_e6a11fbb9b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_5746b6d61b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_864ffa9a9c": {
+        "stato": "nuovo",
+        "titolo": "Normativa",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/contratto-di-sviluppo/sportello-pn-ric-21-27-e-tecnologie-step/normativa",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia / Ministero delle Imprese e del Made in Italy",
+        "requisiti": "Il bando (Contratti di Sviluppo - Sportello PN RIC 21-27 e tecnologie STEP) si rivolge a imprese di qualsiasi dimensione (con una specifica riserva per le PMI) che realizzano programmi di sviluppo industriale con progetti di investimento produttivo e/o ricerca e sviluppo localizzati nelle Regioni meno sviluppate (incluso il Molise), coerenti con le tecnologie critiche STEP (tecnologie digitali e deeptech, tecnologie pulite, biotecnologie) e rispettosi del principio DNSH. Essendo una S.r.l. con sede a Campobasso (Molise) operante nell'elettronica/hardware e nello sviluppo tecnologico, la startup possiede i requisiti territoriali e di settore.",
+        "fondo": "Finanziamento agevolato e contributo a fondo perduto (secondo le forme previste dai Contratti di Sviluppo e dalle maggiorazioni regionali STEP)",
+        "voto": 8,
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_123aa62490": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_ebd2f92164": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_d213f42278": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_fe1d70b1ea": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_8388b8ad20": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_575d449f9b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_8880498ee3": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_cbc12c3080": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2a961de78d": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_2844f65dde": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_c0fb413c7a": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_41fdde3853": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_89ffea68be": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_493aa59c25": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_347db23164": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_f62d4662f9": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_e4de058033": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_8cf82be866": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_dbbd375c0b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_5eef9c4a35": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_19fac90b83": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
+    },
+    "start_58b6b1262b": {
+        "stato": "ignorato",
+        "data_rilevazione": "02/12/2026"
     }
 }
