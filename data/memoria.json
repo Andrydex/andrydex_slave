@@ -21,39 +21,6 @@
         "stato": "ignorato",
         "data_rilevazione": "17/11/2026"
     },
-    "3828": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
-    "3843": {
-        "stato": "inviato",
-        "titolo": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-        "scadenza": "2026-11-06 23:59:00",
-        "store": "PC, Steam",
-        "data_rilevazione": "04/11/2026"
-    },
-    "uni_a7b956fa3a": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
-    "uni_06a3f3a281": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
-    "uni_44ca5b2737": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
-    "uni_634acbaf28": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
-    "uni_0016c8b9e8": {
-        "stato": "ignorato",
-        "data_rilevazione": "04/11/2026"
-    },
     "3845": {
         "stato": "inviato",
         "titolo": "Flotsam (Epic Games) Giveaway",
@@ -1602,5 +1569,39 @@
     "uni_526b11c76d": {
         "stato": "ignorato",
         "data_rilevazione": "03/12/2026"
+    },
+    "3872": {
+        "stato": "inviato",
+        "titolo": "DUNK Playtest Steam Key Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+        "scadenza": "2026-12-06 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "04/12/2026"
+    },
+    "1294": {
+        "stato": "inviato",
+        "titolo": "Die Young (IndieGala) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/die-young",
+        "scadenza": "N/A",
+        "store": "PC, DRM-Free",
+        "data_rilevazione": "04/12/2026"
+    },
+    "uni_dc94ac32f0": {
+        "stato": "ignorato",
+        "data_rilevazione": "04/12/2026"
+    },
+    "uni_b581938880": {
+        "stato": "ignorato",
+        "data_rilevazione": "04/12/2026"
+    },
+    "uni_c973d7ff7f": {
+        "stato": "ignorato",
+        "data_rilevazione": "04/12/2026"
+    },
+    "uni_7c54cf04fa": {
+        "stato": "ignorato",
+        "data_rilevazione": "04/12/2026"
     }
 }
