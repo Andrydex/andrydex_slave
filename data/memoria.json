@@ -21,52 +21,6 @@
         "stato": "ignorato",
         "data_rilevazione": "17/11/2026"
     },
-    "3845": {
-        "stato": "inviato",
-        "titolo": "Flotsam (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/flotsam-epic-games-giveaway",
-        "scadenza": "2026-11-12 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "05/11/2026"
-    },
-    "3844": {
-        "stato": "inviato",
-        "titolo": "Idle Champions of the Forgotten Realms: Morte's Renown Pack Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/idle-champions-of-the-forgotten-realms-morte-s-renown-pack-giveaway",
-        "scadenza": "2026-11-12 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_20503f42f9": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_dbb34a6035": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_cffcebb9d1": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_e3080df5d7": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_0a6aa7759e": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_bf6d45394c": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
-    "uni_bce2081f09": {
-        "stato": "ignorato",
-        "data_rilevazione": "05/11/2026"
-    },
     "3847": {
         "stato": "inviato",
         "titolo": "GMH - Good Morning Human (Epic Games) Giveaways",
@@ -560,13 +514,8 @@
         "data_rilevazione": "18/11/2026"
     },
     "3855": {
-        "stato": "inviato",
-        "titolo": "World of Warships: Black Friday Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway",
-        "scadenza": "2026-12-04 23:59:00",
-        "store": "PC",
-        "data_rilevazione": "19/11/2026"
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
     },
     "3853": {
         "stato": "inviato",
@@ -852,13 +801,8 @@
         "data_rilevazione": "28/11/2026"
     },
     "3862": {
-        "stato": "inviato",
-        "titolo": "Ba Bị (itch.io) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/n-a",
-        "scadenza": "2026-12-04 23:59:00",
-        "store": "PC, Itch.io",
-        "data_rilevazione": "28/11/2026"
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
     },
     "3861": {
         "stato": "inviato",
@@ -1603,5 +1547,43 @@
     "uni_7c54cf04fa": {
         "stato": "ignorato",
         "data_rilevazione": "04/12/2026"
+    },
+    "uni_9212b9494a": {
+        "stato": "nuovo",
+        "titolo": "Dipartimento di Economia Marco Biagi - bando prot. n. 338987 del 04/12/2026 Rep. 2855/2026",
+        "url": "https://www.unimore.it/it/ateneo/bandi/dipartimento-di-economia-marco-biagi-bando-prot-n-338987-del-04122026-rep-28552026",
+        "tipo": "universita",
+        "scadenza": "09/12/2026",
+        "luogo": "Modena (Dipartimento di Economia Marco Biagi, Unimore)",
+        "durata": "3 mesi",
+        "ente": "Università degli Studi di Modena e Reggio Emilia (Dipartimento di Economia Marco Biagi)",
+        "argomenti": "Supporto specialistico alle attività scientifiche e organizzative della conferenza Fintech2027, gestione call for papers e supporto a processi di peer review.",
+        "requisiti": "Diploma di laurea magistrale appartenente alle classi LM-16, LM-56, LM-76 o LM-77 (il profilo DCI / LM-77 è espressamente ammesso).",
+        "voto": 9,
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_b5a2f7b1bd": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_5c59a24a85": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_7ebd24fd8a": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_2fcef6ed4e": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_d53ba19b39": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
+    },
+    "uni_b3a42e3289": {
+        "stato": "ignorato",
+        "data_rilevazione": "05/12/2026"
     }
 }
