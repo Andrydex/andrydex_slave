@@ -21,24 +21,6 @@
         "stato": "ignorato",
         "data_rilevazione": "17/11/2026"
     },
-    "3849": {
-        "stato": "inviato",
-        "titolo": "Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
-        "scadenza": "N/A",
-        "store": "PC",
-        "data_rilevazione": "10/11/2026"
-    },
-    "3848": {
-        "stato": "inviato",
-        "titolo": "RUNZ Playtest Steam Key Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/runz-playtest-steam-key-giveaway",
-        "scadenza": "2026-11-17 23:59:00",
-        "store": "PC, Steam",
-        "data_rilevazione": "10/11/2026"
-    },
     "uni_76ad520765": {
         "stato": "ignorato",
         "titolo": "Bando Erasmus+ KA 131 Blended Intensive Programme (BIP) per studenti Unimore a.a. 2025/26 - Quarta finestra di apertura",
@@ -51,58 +33,6 @@
         "argomenti": "Programmi Intensivi Misti (BIP) Erasmus+ KA 131, mobilità internazionale, apprendimento virtuale e fisico, sviluppo di competenze trasversali, innovazione didattica, sostenibilità (es. Sustainable Fashion).",
         "requisiti": "Studente iscritto a un Corso di Studio dell'Ateneo Unimore e mantenere tale status per tutta la durata del Programma BIP; adeguata conoscenza della lingua di svolgimento del Programma BIP. Per la quarta finestra di apertura, è esplicitamente previsto il BIP 'Sustainable Fashion' per il Dipartimento di Economia 'Marco Biagi', a cui appartiene il corso DCI (Direzione e Consulenza d'Impresa) del candidato. Sono ammessi anche studenti di CdL in Tecniche di radiologia medica, Dipartimento di Ingegneria 'Enzo Ferrari' e CdL Matematica.",
         "voto": 9,
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_48fc7f6e45": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_15ed9cbf89": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_a4d358260a": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_778121a45b": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_57ba999009": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_f0bd38beca": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_ef78ad1089": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_84454bb2d0": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_dd8c9140c3": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "uni_098ceb8acd": {
-        "stato": "ignorato",
-        "data_rilevazione": "10/11/2026"
-    },
-    "start_8de274720a": {
-        "stato": "nuovo",
-        "titolo": "APPROFONDISCI",
-        "url": "https://www.invitalia.it/news-media/news/smartstart-italia-quattro-anni-raccolti-658-milioni-di-euro-di-capitali-privati-nelle-startup",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia",
-        "requisiti": "Il programma Smart&Start Italia è rivolto alle startup innovative che intendono avviare o sviluppare la propria attività. Nello specifico, la conversione del finanziamento agevolato in contributo a fondo perduto è possibile per le startup che, dopo aver ottenuto il finanziamento, attraggono investitori privati o rafforzano la propria struttura patrimoniale attraverso nuovi conferimenti dei soci.",
-        "fondo": "Fondo perduto / Finanziamento agevolato",
-        "voto": 8,
         "data_rilevazione": "10/11/2026"
     },
     "uni_694fb740d9": {
@@ -1413,5 +1343,68 @@
         "scadenza": "2026-12-14 23:59:00",
         "store": "PC, Epic Games Store",
         "data_rilevazione": "08/12/2026"
+    },
+    "3878": {
+        "stato": "inviato",
+        "titolo": "TTPK (Stove) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+        "scadenza": "2026-12-22 23:59:00",
+        "store": "PC",
+        "data_rilevazione": "10/12/2026"
+    },
+    "3877": {
+        "stato": "inviato",
+        "titolo": "PInlody Midnight Gold (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+        "scadenza": "2027-01-09 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "10/12/2026"
+    },
+    "3876": {
+        "stato": "inviato",
+        "titolo": "Wondering Heart (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+        "scadenza": "2027-01-09 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "10/12/2026"
+    },
+    "3875": {
+        "stato": "inviato",
+        "titolo": "World of Tanks Holiday Ops Bonus Code Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway",
+        "scadenza": "2027-01-11 23:59:00",
+        "store": "PC",
+        "data_rilevazione": "10/12/2026"
+    },
+    "1302": {
+        "stato": "inviato",
+        "titolo": "Call of Juarez: Gunslinger (Steam) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+        "scadenza": "2026-12-11 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "10/12/2026"
+    },
+    "uni_6cf4522b3b": {
+        "stato": "ignorato",
+        "data_rilevazione": "10/12/2026"
+    },
+    "uni_33efda3b43": {
+        "stato": "nuovo",
+        "titolo": "Bando per tesi di laurea VALUTRE PREMIA",
+        "url": "https://www.unimore.it/it/ateneo/bandi/bando-tesi-di-laurea-valutre-premia",
+        "tipo": "universita",
+        "scadenza": "15/02/2027",
+        "luogo": "Milano (Consiglio regionale della Lombardia)",
+        "durata": "N.D.",
+        "ente": "Consiglio regionale della Lombardia",
+        "argomenti": "Analisi e valutazione di politiche pubbliche attuate su base regionale",
+        "requisiti": "Bando aperto a giovani laureati magistrali (con voto non inferiore a 100/110) e dottori di ricerca che abbiano conseguito il titolo nel periodo dal 1° agosto 2025 al 31 dicembre 2026. Il bando non pone restrizioni sui dipartimenti o corsi di laurea magistrale di provenienza, purché la tesi sia incentrata sull'analisi e la valutazione di politiche pubbliche regionali. Compatibile con il profilo magistrale di Economia e DCI.",
+        "voto": 8,
+        "data_rilevazione": "10/12/2026"
     }
 }
