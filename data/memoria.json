@@ -35,38 +35,6 @@
         "voto": 9,
         "data_rilevazione": "10/11/2026"
     },
-    "uni_694fb740d9": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_8a5730daea": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_7e364b321e": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_f353a4105f": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_113e58d6ec": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_83d1a12abe": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_a77320f5e6": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
-    "uni_0d1cf532c4": {
-        "stato": "ignorato",
-        "data_rilevazione": "11/11/2026"
-    },
     "3851": {
         "stato": "inviato",
         "titolo": "The Legend of California (Playtest) Steam Key Giveaway",
@@ -1406,5 +1374,52 @@
         "requisiti": "Bando aperto a giovani laureati magistrali (con voto non inferiore a 100/110) e dottori di ricerca che abbiano conseguito il titolo nel periodo dal 1° agosto 2025 al 31 dicembre 2026. Il bando non pone restrizioni sui dipartimenti o corsi di laurea magistrale di provenienza, purché la tesi sia incentrata sull'analisi e la valutazione di politiche pubbliche regionali. Compatibile con il profilo magistrale di Economia e DCI.",
         "voto": 8,
         "data_rilevazione": "10/12/2026"
+    },
+    "3882": {
+        "stato": "inviato",
+        "titolo": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
+        "scadenza": "2026-12-12 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "11/12/2026"
+    },
+    "3881": {
+        "stato": "inviato",
+        "titolo": "Dying Light - Hellraid (Epic Games) Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
+        "scadenza": "2026-12-12 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "11/12/2026"
+    },
+    "3879": {
+        "stato": "inviato",
+        "titolo": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+        "scadenza": "2026-12-17 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "11/12/2026"
+    },
+    "uni_5b46cd53b5": {
+        "stato": "ignorato",
+        "data_rilevazione": "11/12/2026"
+    },
+    "uni_6955d4a22e": {
+        "stato": "ignorato",
+        "data_rilevazione": "11/12/2026"
+    },
+    "start_8de274720a": {
+        "stato": "nuovo",
+        "titolo": "APPROFONDISCI",
+        "url": "https://www.invitalia.it/news-media/news/smartstart-italia-quattro-anni-raccolti-658-milioni-di-euro-di-capitali-privati-nelle-startup",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia / Ministero delle Imprese e del Made in Italy",
+        "requisiti": "Startup innovative (o da costituirsi) operanti nei settori dell'innovazione tecnologica, digitale, sviluppo di software, produzione di hardware o sostenibilità, con sede in Italia. Il progetto presentato da Andrea Colacicco e Angelo Di Nunzio (S.r.l. in Molise) rispecchia i requisiti formali e sostanziali per l'accesso a Smart&Start Italia.",
+        "fondo": "Finanziamento agevolato con meccanismo di conversione parziale in fondo perduto",
+        "voto": 9,
+        "data_rilevazione": "11/12/2026"
     }
 }
