@@ -35,32 +35,6 @@
         "voto": 9,
         "data_rilevazione": "10/11/2026"
     },
-    "3851": {
-        "stato": "inviato",
-        "titolo": "The Legend of California (Playtest) Steam Key Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/the-legend-of-california-playtest-steam-key-giveaway",
-        "scadenza": "2026-11-18 23:59:00",
-        "store": "PC, Steam",
-        "data_rilevazione": "12/11/2026"
-    },
-    "3850": {
-        "stato": "inviato",
-        "titolo": "Knightica (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/knightica-epic-games-giveaway",
-        "scadenza": "2026-11-19 23:59:00",
-        "store": "PC, Android, iOS, Epic Games Store",
-        "data_rilevazione": "12/11/2026"
-    },
-    "uni_615c606659": {
-        "stato": "ignorato",
-        "data_rilevazione": "12/11/2026"
-    },
-    "uni_685aed8555": {
-        "stato": "ignorato",
-        "data_rilevazione": "12/11/2026"
-    },
     "uni_6ee9670cba": {
         "stato": "ignorato",
         "data_rilevazione": "13/11/2026"
@@ -1421,5 +1395,38 @@
         "fondo": "Finanziamento agevolato con meccanismo di conversione parziale in fondo perduto",
         "voto": 9,
         "data_rilevazione": "11/12/2026"
+    },
+    "1482": {
+        "stato": "inviato",
+        "titolo": "Will Glow the Wisp (itchio) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+        "scadenza": "2027-01-05 23:59:59",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_e0b22a63cc": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_115bcd3446": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_3f70aa6cf5": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_0503de199a": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_4a89f90dd5": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
+    },
+    "uni_e090de2a28": {
+        "stato": "ignorato",
+        "data_rilevazione": "12/12/2026"
     }
 }
