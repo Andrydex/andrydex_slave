@@ -35,10 +35,6 @@
         "voto": 9,
         "data_rilevazione": "10/11/2026"
     },
-    "uni_6ee9670cba": {
-        "stato": "ignorato",
-        "data_rilevazione": "13/11/2026"
-    },
     "uni_8711eda946": {
         "stato": "ignorato",
         "data_rilevazione": "14/11/2026"
@@ -1428,5 +1424,14 @@
     "uni_e090de2a28": {
         "stato": "ignorato",
         "data_rilevazione": "12/12/2026"
+    },
+    "3849": {
+        "stato": "inviato",
+        "titolo": "Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
+        "scadenza": "N/A",
+        "store": "PC",
+        "data_rilevazione": "13/12/2026"
     }
 }
