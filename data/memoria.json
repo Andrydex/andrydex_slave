@@ -1425,5 +1425,31 @@
         "scadenza": "N/A",
         "store": "PC",
         "data_rilevazione": "13/12/2026"
+    },
+    "3886": {
+        "stato": "inviato",
+        "titolo": "Bunnyhop (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+        "scadenza": "2026-12-31 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "15/12/2026"
+    },
+    "3843": {
+        "stato": "inviato",
+        "titolo": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+        "scadenza": "2026-12-15 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "15/12/2026"
+    },
+    "uni_eb65083b5d": {
+        "stato": "ignorato",
+        "data_rilevazione": "15/12/2026"
+    },
+    "uni_3c82f867f4": {
+        "stato": "ignorato",
+        "data_rilevazione": "15/12/2026"
     }
 }
