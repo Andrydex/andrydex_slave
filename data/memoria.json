@@ -49,42 +49,6 @@
         "voto": 8,
         "data_rilevazione": "14/11/2026"
     },
-    "start_f9b9c1f78e": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_6f46bee310": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_6b0611675e": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_e66b2c9374": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_cf0475c092": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_7419312b16": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_aa68e7b411": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_9b668e8e8d": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
-    "start_d38330b2b0": {
-        "stato": "ignorato",
-        "data_rilevazione": "16/11/2026"
-    },
     "3852": {
         "stato": "inviato",
         "titolo": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
@@ -1451,5 +1415,14 @@
     "uni_3c82f867f4": {
         "stato": "ignorato",
         "data_rilevazione": "15/12/2026"
+    },
+    "3887": {
+        "stato": "inviato",
+        "titolo": "Courier of the Dead (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+        "scadenza": "2027-01-03 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "16/12/2026"
     }
 }
