@@ -1424,5 +1424,81 @@
         "scadenza": "2027-01-03 23:59:00",
         "store": "PC, Epic Games Store",
         "data_rilevazione": "16/12/2026"
+    },
+    "uni_b812aaa3fe": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_333d022afe": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_7363186de2": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_9af58f5680": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_038727b0a9": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_670e40a25d": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_6a903c4b87": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_fe4ff4b06d": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_487367790e": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_d31423ab78": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "uni_a40717966d": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_f9b9c1f78e": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_6f46bee310": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_6b0611675e": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_e66b2c9374": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_cf0475c092": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_7419312b16": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_aa68e7b411": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
+    },
+    "start_9b668e8e8d": {
+        "stato": "ignorato",
+        "data_rilevazione": "16/12/2026"
     }
 }
