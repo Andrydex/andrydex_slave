@@ -17,10 +17,6 @@
         "voto": 7,
         "data_rilevazione": "24/10/2026"
     },
-    "3831": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
     "uni_76ad520765": {
         "stato": "ignorato",
         "titolo": "Bando Erasmus+ KA 131 Blended Intensive Programme (BIP) per studenti Unimore a.a. 2025/26 - Quarta finestra di apertura",
@@ -48,63 +44,6 @@
         "requisiti": "Diploma di laurea v.o. in Economia e commercio, ovvero laurea specialistica o laurea magistrale (D.M. 509/99 e D.M. 270/2004) equiparata ai sensi del D.M. 09 Luglio 2009, appartenente ad una delle seguenti classi: 64/S, 84/S, LM-56, LM-77. Eventualmente laurea triennale appartenente alla classe 17 (D.M. 509/99) o L18 (D.M. 270/04), più Master universitario o Diploma di specializzazione universitaria. È richiesta esperienza e competenza nella gestione delle attività di comunicazione e attraverso i canali dei social media. Il profilo dello studente (LM-77, DCI) e le sue esperienze pregresse nel settore social media/video-creation e in progetti di imprenditorialità/comunicazione sono pienamente allineati ai requisiti accademici e di esperienza richiesti.",
         "voto": 8,
         "data_rilevazione": "14/11/2026"
-    },
-    "3852": {
-        "stato": "inviato",
-        "titolo": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-        "scadenza": "2026-12-02 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_a7037c4fc4": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_d405dbfe7c": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_ce9c7338d2": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_a4e6ae6a76": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_620ed4c69e": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_dec7ffd9ce": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_fb3dc543a1": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_2d779ddea2": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_8814440346": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_f9b9af686a": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_f6c2627f1c": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
-    },
-    "uni_0f9a7ed0e8": {
-        "stato": "ignorato",
-        "data_rilevazione": "17/11/2026"
     },
     "3785": {
         "stato": "inviato",
@@ -1500,5 +1439,78 @@
     "start_9b668e8e8d": {
         "stato": "ignorato",
         "data_rilevazione": "16/12/2026"
+    },
+    "3891": {
+        "stato": "inviato",
+        "titolo": "Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
+        "scadenza": "2027-01-04 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "17/12/2026"
+    },
+    "3890": {
+        "stato": "inviato",
+        "titolo": "Epic Extras (Epic Games) Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
+        "scadenza": "2027-01-07 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "17/12/2026"
+    },
+    "3888": {
+        "stato": "inviato",
+        "titolo": "My Time at Sandrock (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+        "scadenza": "2026-12-18 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_08a2eab1a1": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_30f4b709d4": {
+        "stato": "nuovo",
+        "titolo": "Bando Percorsi abilitanti insegnanti a.a. 2026-2027",
+        "url": "https://www.unimore.it/it/ateneo/bandi/bando-percorsi-abilitanti-insegnanti-aa-2026-2027",
+        "tipo": "universita",
+        "scadenza": "11/01/2027",
+        "luogo": "Modena e Reggio Emilia (Unimore)",
+        "durata": "N.D.",
+        "ente": "Università degli Studi di Modena e Reggio Emilia",
+        "argomenti": "Formazione iniziale e abilitazione docenti (Percorsi abilitanti 30 e 60 CFU)",
+        "requisiti": "Il bando è aperto a laureati magistrali, diplomati ITP e studenti regolarmente iscritti a corsi di laurea magistrale la cui classe di appartenenza permette l'accesso alle specifiche classi di concorso delle scuole (es. classi A-45 e A-46 per l'area economica, previa verifica dei crediti curricolari richiesti dalla normativa vigente DPR 19/2016 e DM 259/2017).",
+        "voto": 7,
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_916c4adcb1": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_acf5fdd688": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_b1a180aa7b": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_0ed8a72f06": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_94d2ac392c": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_3145212723": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
+    },
+    "uni_6b88a4035c": {
+        "stato": "ignorato",
+        "data_rilevazione": "17/12/2026"
     }
 }
