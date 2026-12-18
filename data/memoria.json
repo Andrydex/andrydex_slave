@@ -45,47 +45,6 @@
         "voto": 8,
         "data_rilevazione": "14/11/2026"
     },
-    "3785": {
-        "stato": "inviato",
-        "titolo": "RIDE 6 Welcome Bikes Pack Steam Key Giveaway",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway",
-        "scadenza": "N/A",
-        "store": "PC, Steam",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_f8ca91c2e5": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_838db2e0c9": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_fb224a3759": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_c200bfccb3": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_0186101f98": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_754eaf9bee": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_18c7e9f81b": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
-    "uni_2129481c93": {
-        "stato": "ignorato",
-        "data_rilevazione": "18/11/2026"
-    },
     "3855": {
         "stato": "ignorato",
         "data_rilevazione": "05/12/2026"
@@ -1512,5 +1471,68 @@
     "uni_6b88a4035c": {
         "stato": "ignorato",
         "data_rilevazione": "17/12/2026"
+    },
+    "3897": {
+        "stato": "inviato",
+        "titolo": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
+        "scadenza": "2026-12-19 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "18/12/2026"
+    },
+    "3896": {
+        "stato": "inviato",
+        "titolo": "Vampire Party (Steam) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+        "scadenza": "2026-12-20 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "18/12/2026"
+    },
+    "3895": {
+        "stato": "inviato",
+        "titolo": "PlateUp! (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+        "scadenza": "2026-12-19 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "18/12/2026"
+    },
+    "3894": {
+        "stato": "inviato",
+        "titolo": "Circle Empires (GOG) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+        "scadenza": "2026-12-21 23:59:00",
+        "store": "PC, GOG",
+        "data_rilevazione": "18/12/2026"
+    },
+    "2994": {
+        "stato": "inviato",
+        "titolo": "Breathedge (Steam) Key Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+        "scadenza": "2026-12-19 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "18/12/2026"
+    },
+    "3893": {
+        "stato": "inviato",
+        "titolo": "Nightholme Playtest (Steam) Key Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
+        "scadenza": "2026-12-20 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "18/12/2026"
+    },
+    "3892": {
+        "stato": "inviato",
+        "titolo": "Train Sim World 7: Metrolink Holiday Train Pack (Steam) Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
+        "scadenza": "2027-01-04 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "18/12/2026"
     }
 }
