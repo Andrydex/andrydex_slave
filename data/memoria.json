@@ -49,40 +49,6 @@
         "stato": "ignorato",
         "data_rilevazione": "05/12/2026"
     },
-    "3853": {
-        "stato": "inviato",
-        "titolo": "Mark of the Deep (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/mark-of-the-deep-epic-games-giveaway",
-        "scadenza": "2026-11-26 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "19/11/2026"
-    },
-    "3331": {
-        "stato": "inviato",
-        "titolo": "Last Room (IndieGala) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
-        "scadenza": "N/A",
-        "store": "PC, DRM-Free",
-        "data_rilevazione": "19/11/2026"
-    },
-    "uni_ae0879718d": {
-        "stato": "ignorato",
-        "data_rilevazione": "19/11/2026"
-    },
-    "uni_7d41360ab1": {
-        "stato": "ignorato",
-        "data_rilevazione": "19/11/2026"
-    },
-    "uni_c12c97943d": {
-        "stato": "ignorato",
-        "data_rilevazione": "19/11/2026"
-    },
-    "uni_e8b9786e0f": {
-        "stato": "ignorato",
-        "data_rilevazione": "19/11/2026"
-    },
     "uni_22e7f075dd": {
         "stato": "ignorato",
         "data_rilevazione": "20/11/2026"
@@ -1534,5 +1500,47 @@
         "scadenza": "2027-01-04 23:59:00",
         "store": "PC, Steam",
         "data_rilevazione": "18/12/2026"
+    },
+    "3899": {
+        "stato": "inviato",
+        "titolo": "1000xRESIST (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+        "scadenza": "2026-12-20 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "19/12/2026"
+    },
+    "3898": {
+        "stato": "inviato",
+        "titolo": "Town of illustive (STOVE) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
+        "scadenza": "2026-12-20 23:59:00",
+        "store": "PC",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_f1c7f38e08": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_fb224a3759": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_e915d455c7": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_754eaf9bee": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_18c7e9f81b": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
+    },
+    "uni_2129481c93": {
+        "stato": "ignorato",
+        "data_rilevazione": "19/12/2026"
     }
 }
