@@ -49,10 +49,6 @@
         "stato": "ignorato",
         "data_rilevazione": "05/12/2026"
     },
-    "uni_22e7f075dd": {
-        "stato": "ignorato",
-        "data_rilevazione": "20/11/2026"
-    },
     "uni_28212224ba": {
         "stato": "nuovo",
         "titolo": "BANDO ERASMUS+ KA 131 PER STUDIO 2027/2028 UE ED EXTRA UE",
@@ -65,10 +61,6 @@
         "argomenti": "Mobilità per studio (frequenza corsi ed esami), preparazione tesi, tirocinio complementare",
         "requisiti": "Regolare iscrizione all'a.a. 2026/2027 a corsi di laurea magistrale (come DCI) presso Unimore. Il Dipartimento di Economia 'Marco Biagi' è esplicitamente ammesso e può indicare fino a dieci sedi. Conoscenza linguistica B2 o superiore, dimostrabile con certificato internazionale (es. IELTS) o esami universitari.",
         "voto": 9,
-        "data_rilevazione": "20/11/2026"
-    },
-    "uni_11cb5fd5bc": {
-        "stato": "ignorato",
         "data_rilevazione": "20/11/2026"
     },
     "uni_48458f1e5c": {
@@ -1542,5 +1534,23 @@
     "uni_2129481c93": {
         "stato": "ignorato",
         "data_rilevazione": "19/12/2026"
+    },
+    "3901": {
+        "stato": "inviato",
+        "titolo": "Graveyard Keeper (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+        "scadenza": "2026-12-21 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "20/12/2026"
+    },
+    "3900": {
+        "stato": "inviato",
+        "titolo": "Bebok Invasion (Xbox) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+        "scadenza": "N/A",
+        "store": "PC, Xbox Series X|S, Xbox One",
+        "data_rilevazione": "20/12/2026"
     }
 }
