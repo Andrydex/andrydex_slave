@@ -1,7 +1,7 @@
 {
   "gaming_worker": {
     "status": "ok",
-    "last_check": "2026-12-20T19:01:26.308261"
+    "last_check": "2026-12-21T22:22:30.432377"
   },
   "steam_worker": {
     "status": "ok",
@@ -9,14 +9,14 @@
   },
   "cheapshark_worker": {
     "status": "error: slice(None, 10, None)",
-    "last_check": "2026-12-20T19:01:26.461360"
+    "last_check": "2026-12-21T22:22:30.519767"
   },
   "unigreen_worker": {
     "status": "ok",
-    "last_check": "2026-12-20T19:02:07.488931"
+    "last_check": "2026-12-21T22:23:12.287578"
   },
   "startup_worker": {
     "status": "ok",
-    "last_check": "2026-12-20T19:03:06.449988"
+    "last_check": "2026-12-21T22:24:19.587608"
   }
 }

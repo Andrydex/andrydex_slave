@@ -409,7 +409,7 @@
         "data_rilevazione": "29/11/2026"
     },
     "start_e2bafd7466": {
-        "stato": "nuovo",
+        "stato": "ignorato",
         "titolo": "Leggi tuttosu Sviluppo competenze specialistiche delle Pmi",
         "url": "https://www.invitalia.it/incentivi-e-strumenti/sviluppo-competenze-specialistiche-delle-pmi",
         "tipo": "startup",
@@ -1552,5 +1552,23 @@
         "scadenza": "N/A",
         "store": "PC, Xbox Series X|S, Xbox One",
         "data_rilevazione": "20/12/2026"
+    },
+    "3903": {
+        "stato": "inviato",
+        "titolo": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+        "scadenza": "2026-12-27 23:59:00",
+        "store": "PC, Steam",
+        "data_rilevazione": "21/12/2026"
+    },
+    "3902": {
+        "stato": "inviato",
+        "titolo": "Demonic Mahjong (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
+        "scadenza": "2026-12-22 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "21/12/2026"
     }
 }
