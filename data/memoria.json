@@ -3,20 +3,6 @@
         "stato": "ignorato",
         "data_rilevazione": "09/12/2026"
     },
-    "uni_5c403db7e0": {
-        "stato": "ignorato",
-        "titolo": "Dipartimento di Economia Marco Biagi - bando prot. n. 307872 del 23/10/2026 Rep. 2429/2026",
-        "url": "https://www.unimore.it/it/ateneo/bandi/dipartimento-di-economia-marco-biagi-bando-prot-n-307872-del-23102026-rep-24292026",
-        "tipo": "universita",
-        "scadenza": "30/10/2026",
-        "luogo": "Modena (Dipartimento di Economia Marco Biagi, Università degli Studi di Modena e Reggio Emilia)",
-        "durata": "2 mesi (per un massimo di 30 giorni lavorativi)",
-        "ente": "Dipartimento di Economia Marco Biagi - Università degli Studi di Modena e Reggio Emilia",
-        "argomenti": "Incarico di collaborazione per il Progetto ICARO Unimore, focalizzato sulla formazione degli studenti all'innovazione e all'imprenditività. Le attività includono supporto all'ideazione e composizione dei team e mentoring rivolto a studenti per la validazione di soluzioni innovative.",
-        "requisiti": "Diploma di laurea v.o. in Economia Aziendale, oppure laurea specialistica o magistrale (classe 84/S o LM-77). In alternativa, laurea triennale (classe 17 o L-18) più Master universitario o Diploma di specializzazione universitaria. Si richiede esperienza nell’attività di mentoring e coaching di team imprenditoriali e nell’attività di consulenza nei processi di innovazione di imprese private e pubbliche. Andrea, essendo studente magistrale LM-77 del Dipartimento Biagi, possiede il requisito accademico e ha esperienze rilevanti connesse al progetto.",
-        "voto": 7,
-        "data_rilevazione": "24/10/2026"
-    },
     "uni_76ad520765": {
         "stato": "ignorato",
         "titolo": "Bando Erasmus+ KA 131 Blended Intensive Programme (BIP) per studenti Unimore a.a. 2025/26 - Quarta finestra di apertura",
@@ -50,7 +36,7 @@
         "data_rilevazione": "05/12/2026"
     },
     "uni_28212224ba": {
-        "stato": "nuovo",
+        "stato": "ignorato",
         "titolo": "BANDO ERASMUS+ KA 131 PER STUDIO 2027/2028 UE ED EXTRA UE",
         "url": "https://www.unimore.it/it/ateneo/bandi/bando-erasmus-ka-131-studio-20272028-ue-ed-extra-ue",
         "tipo": "universita",
@@ -1657,5 +1643,30 @@
     "uni_8892c21ccb": {
         "stato": "ignorato",
         "data_rilevazione": "22/12/2026"
+    },
+    "3907": {
+        "stato": "inviato",
+        "titolo": "Fortune Seller (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+        "scadenza": "2026-12-24 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "23/12/2026"
+    },
+    "uni_a51744d344": {
+        "stato": "ignorato",
+        "data_rilevazione": "23/12/2026"
+    },
+    "uni_be76277281": {
+        "stato": "ignorato",
+        "data_rilevazione": "23/12/2026"
+    },
+    "uni_4cb2eee8b6": {
+        "stato": "ignorato",
+        "data_rilevazione": "23/12/2026"
+    },
+    "uni_81238ac94d": {
+        "stato": "ignorato",
+        "data_rilevazione": "23/12/2026"
     }
 }
