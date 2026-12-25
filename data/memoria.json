@@ -49,10 +49,6 @@
         "voto": 9,
         "data_rilevazione": "20/11/2026"
     },
-    "uni_f4030d1bc0": {
-        "stato": "ignorato",
-        "data_rilevazione": "25/11/2026"
-    },
     "3857": {
         "stato": "inviato",
         "titolo": "Bread and Fred (Epic Games) Giveaway",
@@ -1589,5 +1585,176 @@
     "uni_afb74682de": {
         "stato": "ignorato",
         "data_rilevazione": "24/12/2026"
+    },
+    "3183": {
+        "stato": "inviato",
+        "titolo": "DEATHLOOP (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+        "scadenza": "2026-12-26 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3910": {
+        "stato": "inviato",
+        "titolo": "Memoria (GOG) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+        "scadenza": "2026-12-28 23:59:00",
+        "store": "PC, GOG",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3913": {
+        "stato": "inviato",
+        "titolo": "Hotdog Killer (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+        "scadenza": "2027-01-01 23:59:00",
+        "store": "PC, Itch.io",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3914": {
+        "stato": "inviato",
+        "titolo": "Labyrinthine Dreams (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+        "scadenza": "2027-01-05 23:59:00",
+        "store": "PC, Itch.io",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3432": {
+        "stato": "inviato",
+        "titolo": "Saga of the Moon Priestess (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
+        "scadenza": "2026-12-25 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3912": {
+        "stato": "inviato",
+        "titolo": "What Happened to Squad 7 (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+        "scadenza": "2027-01-05 23:59:00",
+        "store": "PC, Itch.io",
+        "data_rilevazione": "25/12/2026"
+    },
+    "819": {
+        "stato": "inviato",
+        "titolo": "Exit Limbo: Opening (IndieGala) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+        "scadenza": "N/A",
+        "store": "PC, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3697": {
+        "stato": "inviato",
+        "titolo": "NIGHTBELL (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
+        "scadenza": "2026-12-31 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3676": {
+        "stato": "inviato",
+        "titolo": "Dire Echo (itchio) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
+        "scadenza": "2026-12-31 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3628": {
+        "stato": "inviato",
+        "titolo": "Liminal Lane (itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+        "scadenza": "2027-01-01 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3765": {
+        "stato": "inviato",
+        "titolo": "Poubelle City (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
+        "scadenza": "2026-12-25 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3911": {
+        "stato": "inviato",
+        "titolo": "Easy as Pi (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+        "scadenza": "2027-01-05 23:59:00",
+        "store": "PC, Itch.io",
+        "data_rilevazione": "25/12/2026"
+    },
+    "1669": {
+        "stato": "inviato",
+        "titolo": "Assassin at Crimson Keep (itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+        "scadenza": "2027-01-05 23:59:59",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3771": {
+        "stato": "inviato",
+        "titolo": "Liminal Space Holiday (Itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+        "scadenza": "2027-01-01 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "3096": {
+        "stato": "inviato",
+        "titolo": "Madness Inside (itch.io) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+        "scadenza": "2026-12-31 23:59:59",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_8f18a67f61": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_b6a1b40a48": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_e0113beb9c": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_69747204fb": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_baab15889a": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_2032882efc": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "uni_442e5514bc": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "start_b69ad8b5ce": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
+    },
+    "start_173aafe964": {
+        "stato": "ignorato",
+        "data_rilevazione": "25/12/2026"
     }
 }
