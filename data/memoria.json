@@ -49,37 +49,6 @@
         "voto": 9,
         "data_rilevazione": "20/11/2026"
     },
-    "3857": {
-        "stato": "inviato",
-        "titolo": "Bread and Fred (Epic Games) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-        "scadenza": "2026-12-03 23:59:00",
-        "store": "PC, Epic Games Store",
-        "data_rilevazione": "26/11/2026"
-    },
-    "3856": {
-        "stato": "inviato",
-        "titolo": "Firestone: Free $100 Welcome Gift",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/firestone-free-100-welcome-gift",
-        "scadenza": "2026-12-03 23:59:00",
-        "store": "PC, Android, iOS, Epic Games Store",
-        "data_rilevazione": "26/11/2026"
-    },
-    "3340": {
-        "stato": "inviato",
-        "titolo": "ANCIENT EVIL (IndieGala) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
-        "scadenza": "N/A",
-        "store": "PC, DRM-Free",
-        "data_rilevazione": "26/11/2026"
-    },
-    "uni_ed9bd8d5d0": {
-        "stato": "ignorato",
-        "data_rilevazione": "26/11/2026"
-    },
     "3334": {
         "stato": "inviato",
         "titolo": "Mysterious House (IndieGala) Giveaway",
@@ -1756,5 +1725,41 @@
     "start_173aafe964": {
         "stato": "ignorato",
         "data_rilevazione": "25/12/2026"
+    },
+    "3917": {
+        "stato": "inviato",
+        "titolo": "UNBEATABLE (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+        "scadenza": "2026-12-27 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "26/12/2026"
+    },
+    "3555": {
+        "stato": "inviato",
+        "titolo": "Together After Dark (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+        "scadenza": "2027-01-02 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "26/12/2026"
+    },
+    "3916": {
+        "stato": "inviato",
+        "titolo": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+        "tipo": "dlc",
+        "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+        "scadenza": "2027-01-08 23:59:00",
+        "store": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
+        "data_rilevazione": "26/12/2026"
+    },
+    "3915": {
+        "stato": "inviato",
+        "titolo": "The Seven Enchantments (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+        "scadenza": "2026-12-29 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "26/12/2026"
     }
 }
