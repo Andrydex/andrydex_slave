@@ -49,177 +49,9 @@
         "voto": 9,
         "data_rilevazione": "20/11/2026"
     },
-    "3859": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "3864": {
-        "stato": "inviato",
-        "titolo": "The Sims 4: Free Maker Packs",
-        "tipo": "dlc",
-        "url": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
-        "scadenza": "2026-12-14 23:59:00",
-        "store": "PC, Playstation 4, Xbox One",
-        "data_rilevazione": "28/11/2026"
-    },
-    "3863": {
-        "stato": "inviato",
-        "titolo": "Lonely in the Winter (itch.io) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-        "scadenza": "2026-12-06 23:59:00",
-        "store": "PC, Itch.io, DRM-Free",
-        "data_rilevazione": "28/11/2026"
-    },
     "3862": {
         "stato": "ignorato",
         "data_rilevazione": "05/12/2026"
-    },
-    "3861": {
-        "stato": "inviato",
-        "titolo": "Rulebound (itch.io) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-        "scadenza": "2026-12-31 23:59:00",
-        "store": "PC, Itch.io",
-        "data_rilevazione": "28/11/2026"
-    },
-    "3865": {
-        "stato": "inviato",
-        "titolo": "OUTBREAK BREAKER (itch.io) Giveaway",
-        "tipo": "gioco",
-        "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
-        "scadenza": "2026-12-02 23:59:00",
-        "store": "PC, Itch.io, DRM-Free",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_a63bee9b6e": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_0ca6851d13": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_0851d9827b": {
-        "stato": "nuovo",
-        "titolo": "Per le imprese",
-        "url": "https://www.invitalia.it/per-le-imprese",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia",
-        "requisiti": "Startup innovative, come il progetto 'Start-up OK' di Andrea Colacicco che prevede l'ideazione e concept di una nuova linea di periferiche green da gaming. Il founder ha un profilo con formazione e esperienze pertinenti all'imprenditorialità innovativa (Contamination Lab, studi in Direzione e consulenza d’impresa).",
-        "fondo": "Finanziamento agevolato / Fondo perduto",
-        "voto": 10,
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_e90eb29491": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_0b4f296430": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_f13a1f7111": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_498ebac46d": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_561c229e14": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_9a5612b4db": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_2487bd23ab": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_ba42c90455": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_0905bc4be4": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_15be95e957": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_028df0dce0": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_3c27be5dfb": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_2d20acb27e": {
-        "stato": "nuovo",
-        "titolo": "Leggi tuttosu Voucher cloud e cybersecurity",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
-        "tipo": "startup",
-        "scadenza": "20/01/2027",
-        "ente": "Invitalia (Ministero delle Imprese e del Made in Italy)",
-        "requisiti": "Il bando è rivolto a PMI e lavoratori autonomi (come il founder Andrea Colacicco) in tutta Italia. I richiedenti devono disporre di un contratto per la fornitura di servizi di connettività con velocità minima in download di 30 Mbps. Il piano di spesa deve essere per l'acquisto di soluzioni tecnologiche nuove, aggiuntive o più avanzate rispetto a quelle in uso, con un importo non inferiore a 4.000,00 euro. È necessario possedere SPID, CNS o CIE, firma digitale e PEC. I prodotti e servizi agevolabili devono essere forniti da soggetti presenti in un elenco ministeriale.",
-        "fondo": "Fondo perduto",
-        "voto": 9,
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_46b9bab0f5": {
-        "stato": "nuovo",
-        "titolo": "Leggi tuttosu Fondo di partecipazione MUR",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/fondo-di-partecipazione-mur",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia",
-        "requisiti": "Destinato a imprese target con progetti di ricerca prossimi al mercato e in ambiti tecnologici strategici, investimenti produttivi strategici e innovativi, o sviluppo di soluzioni tecnologiche market driven ad alta complessità. Le operazioni di investimento devono essere realizzate nel Mezzogiorno.",
-        "fondo": "Finanziamento agevolato",
-        "voto": 7,
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_16e0e051d8": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_e2bafd7466": {
-        "stato": "ignorato",
-        "titolo": "Leggi tuttosu Sviluppo competenze specialistiche delle Pmi",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/sviluppo-competenze-specialistiche-delle-pmi",
-        "tipo": "startup",
-        "scadenza": "21/12/2026",
-        "ente": "Invitalia",
-        "requisiti": "Piccole e medie imprese (PMI) localizzate in Basilicata, Calabria, Campania, Molise, Puglia, Sardegna e Sicilia, in possesso dei requisiti previsti dal Decreto ministeriale 4 settembre 2025 e dal Decreto direttoriale 26 gennaio 2026. Non possono accedere le imprese che hanno già presentato domanda nel precedente sportello. I contributi finanziano attività di formazione del personale dipendente in tema di innovazione tecnologica e transizione verde e digitale.",
-        "fondo": "Fondo perduto",
-        "voto": 7,
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_bce3b915dc": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_4b7ffba581": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_2ab60d05a9": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_c230e4a17f": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
-    },
-    "start_4ebbadf924": {
-        "stato": "ignorato",
-        "data_rilevazione": "29/11/2026"
     },
     "1546": {
         "stato": "inviato",
@@ -1704,5 +1536,63 @@
         "scadenza": "2026-12-28 23:59:00",
         "store": "PC, Epic Games Store",
         "data_rilevazione": "27/12/2026"
+    },
+    "609": {
+        "stato": "inviato",
+        "titolo": "Alien: Isolation (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+        "scadenza": "2026-12-29 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "29/12/2026"
+    },
+    "3919": {
+        "stato": "inviato",
+        "titolo": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+        "scadenza": "2027-01-10 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_12936bdbbc": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_d695d8f761": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_1d4066f9f7": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_91efa49773": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_94a5c26941": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_dc0077f56c": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_fc820d08af": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_a61d628879": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_8e3a1bcb6f": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
+    },
+    "uni_dd1a6e3e2f": {
+        "stato": "ignorato",
+        "data_rilevazione": "29/12/2026"
     }
 }
