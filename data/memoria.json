@@ -1875,5 +1875,23 @@
     "start_bba4efe842": {
         "stato": "ignorato",
         "data_rilevazione": "29/12/2026"
+    },
+    "3922": {
+        "stato": "inviato",
+        "titolo": "Another Crab's Treasure (Epic Games) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+        "scadenza": "2026-12-31 23:59:00",
+        "store": "PC, Epic Games Store",
+        "data_rilevazione": "30/12/2026"
+    },
+    "3921": {
+        "stato": "inviato",
+        "titolo": "Anna's Quest (GOG) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+        "scadenza": "2027-01-02 23:59:00",
+        "store": "PC, GOG",
+        "data_rilevazione": "30/12/2026"
     }
 }
