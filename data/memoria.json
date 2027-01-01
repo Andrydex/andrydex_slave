@@ -53,374 +53,6 @@
         "stato": "ignorato",
         "data_rilevazione": "05/12/2026"
     },
-    "uni_567164fe04": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "uni_3d623bc343": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "uni_8f36c8699c": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_03e2977b80": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_37f3a776aa": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_fbe42eefb6": {
-        "stato": "nuovo",
-        "titolo": "LEGGI TUTTOsu Economia circolare",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/economia-circolare",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia",
-        "requisiti": "Il bando si rivolge a imprese di qualsiasi dimensione (incluse le startup) che svolgono attività industriali, agroindustriali, artigiane, di servizi all'industria e centri di ricerca, che presentano progetti di riconversione produttiva verso modelli di economia circolare e un uso più efficiente e sostenibile delle risorse. Sono ammessi progetti in forma singola o congiunta.",
-        "fondo": "Finanziamento agevolato + Contributo diretto alla spesa",
-        "voto": 7,
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2da061e1fc": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a5b09000c4": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_9038c21499": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_f60c62c8f1": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_834667e071": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_3f363f09cd": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_1bbc64f416": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_0794b231ba": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_3280165253": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_0a94e541fd": {
-        "stato": "nuovo",
-        "titolo": "LEGGI TUTTO\n                        “ON - Oltre Nuove imprese a tasso zero”, dal 1° luglio 2026 disponibile solo il finanziamento agevolato",
-        "url": "https://www.invitalia.it/news-media/news/oltre-nuove-imprese-tasso-zero-dal-1deg-luglio-2026-disponibile-solo-il-finanziamento-agevolato",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia",
-        "requisiti": "Micro e piccole imprese a prevalente o totale partecipazione giovanile o femminile, costituite da non più di 60 mesi (5 anni) o da costituire.",
-        "fondo": "Finanziamento agevolato",
-        "voto": 8,
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_21b7b0cefe": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_adf34c9d70": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_9990a9d35e": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a96634c94c": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2c3befac88": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a8c1009722": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_79905ee91e": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_1dc5f4f22c": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_89117ddef2": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_cc9e2be904": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_c1fba8c64e": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a63fa6639e": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_592f36c120": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_04e5ce6d7d": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_fffd3c285e": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a81697139c": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_18ea86b19c": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_330450c40b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_bb022a4466": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_21ebbf48a1": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_ae6e0803a8": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_da278248df": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2de90b29a6": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_a2c4ddde29": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_1c96bb0340": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_8efe052a15": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_f4afbe3e20": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_00016ffb60": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2cd97f0a6d": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_558e964dad": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_6601a2ec8f": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_ee8603210b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_abc46ff43d": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_d78484d412": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_f12b19126f": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_3d595b6f5a": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_e38905578d": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_5a29c29d0f": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_19c10454f1": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_613bb2b645": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2540ed3ec5": {
-        "stato": "nuovo",
-        "titolo": "Cos'è",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/contratto-di-sviluppo/sportello-pn-ric-21-27-e-tecnologie-step/cose",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia / Ministero delle Imprese e del Made in Italy",
-        "requisiti": "Il proponente è una PMI (S.r.l. con sede operativa in Molise, regione meno sviluppata) che presenta un programma di sviluppo industriale e produttivo coerente con gli ambiti del Regolamento STEP (tecnologie digitali e innovazione delle tecnologie deeptech / tecnologie pulite ed efficienti), garantendo il rispetto del principio DNSH e localizzando l'unità produttiva nelle regioni meno sviluppate (Molise).",
-        "fondo": "Fondo perduto / Finanziamento agevolato",
-        "voto": 8,
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_46b276294b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_db78583309": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_e6a11fbb9b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_5746b6d61b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_864ffa9a9c": {
-        "stato": "nuovo",
-        "titolo": "Normativa",
-        "url": "https://www.invitalia.it/incentivi-e-strumenti/contratto-di-sviluppo/sportello-pn-ric-21-27-e-tecnologie-step/normativa",
-        "tipo": "startup",
-        "scadenza": "Sportello",
-        "ente": "Invitalia / Ministero delle Imprese e del Made in Italy",
-        "requisiti": "Il bando (Contratti di Sviluppo - Sportello PN RIC 21-27 e tecnologie STEP) si rivolge a imprese di qualsiasi dimensione (con una specifica riserva per le PMI) che realizzano programmi di sviluppo industriale con progetti di investimento produttivo e/o ricerca e sviluppo localizzati nelle Regioni meno sviluppate (incluso il Molise), coerenti con le tecnologie critiche STEP (tecnologie digitali e deeptech, tecnologie pulite, biotecnologie) e rispettosi del principio DNSH. Essendo una S.r.l. con sede a Campobasso (Molise) operante nell'elettronica/hardware e nello sviluppo tecnologico, la startup possiede i requisiti territoriali e di settore.",
-        "fondo": "Finanziamento agevolato e contributo a fondo perduto (secondo le forme previste dai Contratti di Sviluppo e dalle maggiorazioni regionali STEP)",
-        "voto": 8,
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_123aa62490": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_ebd2f92164": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_d213f42278": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_fe1d70b1ea": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_8388b8ad20": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_575d449f9b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_8880498ee3": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_cbc12c3080": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2a961de78d": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_2844f65dde": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_c0fb413c7a": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_41fdde3853": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_89ffea68be": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_493aa59c25": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_347db23164": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_f62d4662f9": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_e4de058033": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_8cf82be866": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_dbbd375c0b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_5eef9c4a35": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_19fac90b83": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
-    "start_58b6b1262b": {
-        "stato": "ignorato",
-        "data_rilevazione": "02/12/2026"
-    },
     "3871": {
         "stato": "inviato",
         "titolo": "World of Warships: Holiday Pack Giveaway",
@@ -1788,5 +1420,394 @@
         "scadenza": "2027-01-07 23:59:00",
         "store": "PC, Epic Games Store",
         "data_rilevazione": "31/12/2026"
+    },
+    "3595": {
+        "stato": "inviato",
+        "titolo": "The Lost Painter (itchio) Giveaway",
+        "tipo": "gioco",
+        "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+        "scadenza": "2027-01-01 23:59:00",
+        "store": "PC, Itch.io, DRM-Free",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_6742b44eab": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_a91de38801": {
+        "stato": "nuovo",
+        "titolo": "Smart&Start Italia",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/smartstart-italia",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia (Ministero delle Imprese e del Made in Italy)",
+        "requisiti": "Startup innovative di piccola dimensione costituite da non più di 60 mesi, team di persone e cittadini stranieri con 'startup Visa', o imprese straniere che istituiscono una sede in Italia.",
+        "fondo": "Finanziamento agevolato / Contributo a fondo perduto",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_18905a9736": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_16815a3b72": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_5252ed3df4": {
+        "stato": "nuovo",
+        "titolo": "LEGGI TUTTOsu Resto al Sud 2.0",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Giovani tra i 18 anni compiuti e i 35 anni non ancora compiuti, in condizione di inattività, inoccupazione o disoccupazione, disoccupati del Programma GOL o working poor, residenti o domiciliati nelle regioni del Mezzogiorno (Abruzzo, Basilicata, Calabria, Campania, Molise, Puglia, Sardegna e Sicilia).",
+        "fondo": "Fondo perduto",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_fd4f24e2db": {
+        "stato": "nuovo",
+        "titolo": "LEGGI TUTTOsu Autoimpiego Centro-Nord",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/autoimpiego-centro-nord",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Giovani tra i 18 e i 35 anni in condizione di inattività, inoccupazione, disoccupazione, beneficiari del programma GOL o working poor, residenti o intenzionati ad avviare un'attività nel Centro-Nord Italia.",
+        "fondo": "Fondo perduto",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_f301bfe5b2": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_7771022c92": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_8788e26675": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_481c716a74": {
+        "stato": "nuovo",
+        "titolo": "A chi si rivolge",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/chi-si-rivolge",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese costituite in forma societaria da non più di 60 mesi o team di persone fisiche che vogliono costituire una nuova impresa. La compagine deve essere composta, per oltre la metà numerica dei soci e di quote di partecipazione, da persone di età compresa tra 18 e 35 anni oppure da donne di qualsiasi età.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_91686e91d9": {
+        "stato": "nuovo",
+        "titolo": "Cosa si può fare",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/cosa-si-puo-fare",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Società costituende o costituite da non più di 36 mesi (o da non più di 60 mesi per progetti di ampliamento), a prevalente partecipazione giovanile o femminile.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_b443a451de": {
+        "stato": "nuovo",
+        "titolo": "Settori ammessi",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/settori-ammessi",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile (18-35 anni) o femminile nei settori di produzione beni, servizi, commercio e turismo.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_55138de60b": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_73636657fc": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_8614a4fe30": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_950e2b03c6": {
+        "stato": "nuovo",
+        "titolo": "Modulistica prima fase di valutazione",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/presenta-la-domanda/modulistica-prima-fase-di-valutazione",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese costituite in forma societaria da non più di 60 mesi o team di persone fisiche che vogliono costituire una nuova impresa, con compagine a prevalente partecipazione giovanile o femminile (oltre la metà numerica dei soci e delle quote di partecipazione).",
+        "fondo": "Finanziamento agevolato (dal 1° luglio 2026 i contributi a fondo perduto sono esauriti)",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_0c35b942e6": {
+        "stato": "nuovo",
+        "titolo": "Modulistica seconda fase di valutazione",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/presenta-la-domanda/modulistica-seconda-fase-di-valutazione",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese costituite in forma societaria da non più di 60 mesi oppure team di persone fisiche che vogliono costituire una nuova impresa. La compagine deve essere composta, per oltre la metà numerica dei soci e di quote di partecipazione, da persone di età compresa tra 18 e 35 anni oppure da donne di qualsiasi età.",
+        "fondo": "Finanziamento agevolato (dal 1° luglio 2026 i contributi a fondo perduto sono esauriti)",
+        "voto": 7,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_376201613f": {
+        "stato": "nuovo",
+        "titolo": "Perfezionamento contratto",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/perfezionamento-contratto",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile o femminile",
+        "fondo": "Finanziamento agevolato",
+        "voto": 7,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_e191825b44": {
+        "stato": "nuovo",
+        "titolo": "Documenti per le imprese beneficiarie",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/oltre-nuove-imprese-tasso-zero/le-imprese-beneficiarie/documenti-le-imprese-beneficiarie",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese composte in prevalenza da giovani tra i 18 e i 35 anni oppure da donne di tutte le età, costituite in forma societaria, ivi incluse le cooperative.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_1f0985024e": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_b3eb1e6bb8": {
+        "stato": "nuovo",
+        "titolo": "Requisiti richiesti",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/faq/requisiti-richiesti",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese costituite da non più di 60 mesi o persone fisiche pronte a costituire una società, a prevalente partecipazione giovanile (18-35 anni) o femminile.",
+        "fondo": "Finanziamento agevolato",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_db2bc6c144": {
+        "stato": "nuovo",
+        "titolo": "Presentazione della domanda",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/faq/presentazione-della-domanda",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile o femminile",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_629fe1c46c": {
+        "stato": "nuovo",
+        "titolo": "Valutazione della domanda",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/faq/valutazione-della-domanda",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile o femminile",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_bdcddbb2c1": {
+        "stato": "nuovo",
+        "titolo": "Agevolazioni e spese ammissibili",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/faq/agevolazioni-e-spese-ammissibili",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile (tra i 18 e i 35 anni) o femminile, costituite in forma societaria da non più di 60 mesi o non ancora costituite.",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_7c18bc3206": {
+        "stato": "nuovo",
+        "titolo": "Post ammissione",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/faq/post-ammissione",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile o femminile",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_ffda56785a": {
+        "stato": "nuovo",
+        "titolo": "Normativa",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/nuove-imprese-tasso-zero/normativa",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese di micro e piccola dimensione costituite in forma societaria da non più di 60 mesi, oppure persone fisiche che intendono costituire un'impresa, in cui la compagine societaria sia composta per oltre la metà numerica dei soci e di quote di partecipazione da giovani tra i 18 e i 35 anni o da donne.",
+        "fondo": "Finanziamento agevolato e fondo perduto",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_1e82a8ef16": {
+        "stato": "nuovo",
+        "titolo": "Per saperne di più",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/oltre-nuove-imprese-tasso-zero/saperne-di-piu",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese a prevalente partecipazione giovanile o femminile",
+        "fondo": "Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_7a9080630c": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_adec15e6e0": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_51d933e0ca": {
+        "stato": "nuovo",
+        "titolo": "Vedi il leaflet",
+        "url": "https://www.invitalia.it/news-media/pubblicazioni?ambito%5B%5D=8513&incentivi_e_strumenti%5B%5D=8476&title=&subtitle=&items_per_page=12",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Micro e piccole imprese costituite da non più di 60 mesi (o persone fisiche che si impegnano a costituire una società) con compagine sociale composta in prevalenza (oltre la metà sia come numero di soci che come quote di capitale) da giovani tra i 18 e i 35 anni (under 36) o da donne di tutte le età.",
+        "fondo": "Finanziamento agevolato e contributo a fondo perduto",
+        "voto": 9,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_f271407095": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_24efe34022": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_e20bd262cb": {
+        "stato": "nuovo",
+        "titolo": "Cos'è",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce/cose",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia / Ministero della Cultura",
+        "requisiti": "Team di persone fisiche che vogliono costituire una nuova impresa o imprese costituite da meno di 5 anni operanti nella filiera culturale e creativa nelle regioni del Mezzogiorno (Basilicata, Calabria, Campania, Molise, Puglia, Sardegna, Sicilia).",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_e984622722": {
+        "stato": "nuovo",
+        "titolo": "Cosa si può fare",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce/cosa-si-puo-fare",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese culturali e creative localizzate in Basilicata, Calabria, Campania, Molise, Puglia, Sardegna o Sicilia (progetti fino a 2,5 milioni di euro per investimenti e capitale circolante).",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_6fc76885e2": {
+        "stato": "nuovo",
+        "titolo": "Le agevolazioni",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce/le-agevolazioni",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese, nuove imprese, imprese sociali, enti del Terzo Settore, associazioni e fondazioni che operano nella filiera culturale e creativa (con particolare riferimento al Mezzogiorno).",
+        "fondo": "Fondo perduto + Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_80070104d2": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_088d333cbf": {
+        "stato": "nuovo",
+        "titolo": "FAQ",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce/faq",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Soggetti che rientrano nella definizione di Impresa Culturale e Creativa (ICC) ai sensi dell'art. 25 della legge 206/2023 e del decreto n. 402/2024, oppure soggetti già riconosciuti come ICC e iscritti nella sezione speciale del Registro delle imprese, localizzati o con sede operativa nelle regioni Basilicata, Calabria, Campania, Molise, Puglia, Sardegna e Sicilia.",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 7,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_d66389e92e": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_d34bdf6684": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_b6930044df": {
+        "stato": "nuovo",
+        "titolo": "Presenta la domanda",
+        "url": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce/presenta-la-domanda",
+        "tipo": "startup",
+        "scadenza": "Sportello",
+        "ente": "Invitalia",
+        "requisiti": "Imprese culturali e creative del Mezzogiorno (costituite o da costituire, a seconda della linea Capo A, B o C), in possesso di identità digitale, firma digitale e PEC.",
+        "fondo": "Fondo perduto / Finanziamento agevolato",
+        "voto": 8,
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_b801dfab94": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_c882f79ba8": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_d6a6af0eb5": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_38fab4cce4": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_b92a395e95": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_918a89f019": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_2259cdf26c": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_56d2c249bc": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
+    },
+    "start_73f681fff2": {
+        "stato": "ignorato",
+        "data_rilevazione": "01/01/2027"
     }
 }
